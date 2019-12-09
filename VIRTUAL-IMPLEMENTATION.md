@@ -1,1 +1,2 @@
 # IMAGE OF 3D MODEL 
+![](https://github.com/B-division-2019-2020-odd/Repo-08/blob/master/Screenshot%20(31).png?raw=true)
