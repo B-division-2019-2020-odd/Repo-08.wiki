@@ -6,3 +6,5 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-08/blob/master/Screenshot%20(35).png?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-08/blob/master/Screenshot%20(34).png?raw=true)
 # CIRCUIT CONNECTIONS
+![](https://github.com/B-division-2019-2020-odd/Repo-08/blob/master/CONNECTION.jpeg?raw=true)
+# BILL OF MATERIALS
