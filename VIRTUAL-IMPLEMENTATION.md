@@ -8,3 +8,4 @@
 # CIRCUIT CONNECTIONS
 ![](https://github.com/B-division-2019-2020-odd/Repo-08/blob/master/CONNECTION.jpeg?raw=true)
 # BILL OF MATERIALS
+![](https://github.com/B-division-2019-2020-odd/Repo-08/blob/master/BOM.jpeg?raw=true)
